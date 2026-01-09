@@ -50,16 +50,6 @@ export default function Header() {
             <div className={styles.container}>
                 <span className={styles.logo}>Enkhnomin✨</span>
 
-                {/* <button
-                    className={`${styles.menuButton} ${open ? styles.open : ''}`}
-                    onClick={() => setOpen(!open)}
-                    aria-label="Toggle menu"
-                >
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button> */}
-
                 <button
                     className={styles.menuButton}
                     onClick={() => setOpen(!open)}
